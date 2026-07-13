@@ -1,3 +1,5 @@
-/Final_Project_healthcare/nbproject/private/
 /HealthcareManagement/nbproject/private/
 /HealthcareManagement/build/
+/HealthcareManagement/dist/
+*.class
+
